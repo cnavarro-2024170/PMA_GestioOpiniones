@@ -212,3 +212,4 @@ C:\Users\Informatica\Documents\cnavarro\PMA_GestioOpiniones\authentication-servi
 C:\Users\Informatica\Documents\cnavarro\PMA_GestioOpiniones\authentication-service\auth-service\src\AuthService.Api\obj\Debug\net8.0\AuthServ.C02AB606.Up2Date
 C:\Users\Informatica\Documents\cnavarro\PMA_GestioOpiniones\authentication-service\auth-service\src\AuthService.Api\obj\Debug\net8.0\AuthService.Api.genruntimeconfig.cache
 C:\Users\Informatica\Documents\cnavarro\PMA_GestioOpiniones\authentication-service\auth-service\src\AuthService.Api\obj\Debug\net8.0\ref\AuthService.Api.dll
+C:\Users\Informatica\Documents\cnavarro\PMA_GestioOpiniones\authentication-service\auth-service\src\AuthService.Api\obj\Debug\net8.0\AuthService.Api.sourcelink.json
